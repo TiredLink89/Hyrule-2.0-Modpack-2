@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "id": "ChatonIsHere.Steady",
+  "name": "Steady",
+  "version": "26.11.8",
+  "author": "ChatonIsHere",
+  "description": "Makes servers (and, a little, clients) run smoother: no forced garbage-collection freezes, faster navmesh updates, pathfinding and saves, chunk loading spread over frames, and less memory held. Alta's dead web services are cut off, so nothing waits on them. Gameplay is unchanged.",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Steady/releases/download/v26.11.8/Steady.dll",
+      "sha256": "9f41f919d3ddebe1c9d083ee520ba4670581e0626c206ba8837abb323dff7c51",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ],
+  "source_repo": "https://mods.townshiptale.dev",
+  "installed": {
+    "client_windows": {
+      "sha256": "9f41f919d3ddebe1c9d083ee520ba4670581e0626c206ba8837abb323dff7c51",
+      "libraries": [],
+      "files": {
+        "Steady.dll": "9f41f919d3ddebe1c9d083ee520ba4670581e0626c206ba8837abb323dff7c51"
+      }
+    }
+  }
+}
